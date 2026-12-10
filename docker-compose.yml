@@ -1,0 +1,30 @@
+# CRA MCP — run the stdio server in a container.
+#
+# One-shot (stdio attached to your terminal):
+#   docker compose run --rm -i cra-mcp
+#
+# Build only:
+#   docker compose build
+#
+# Mount your project for assessment (host path → /workspace in container):
+#   CRA_MCP_WORKSPACE=/path/to/your/repo docker compose run --rm -i cra-mcp
+#
+# When registering a workspace inside the container, use the in-container path
+# (default: /workspace), not the host path.
+
+services:
+  cra-mcp:
+    build: .
+    image: cra-mcp:local
+    stdin_open: true
+    tty: false
+    volumes:
+      - cra-mcp-data:/data:z
+      - ${CRA_MCP_WORKSPACE:-.}:/workspace:ro,z
+    user: "${CRA_MCP_UID:-10001}:${CRA_MCP_GID:-10001}"
+    environment:
+      CRA_MCP_DATA_DIR: /data
+      CRA_MCP_TELEMETRY_ENABLED: ${CRA_MCP_TELEMETRY_ENABLED:-false}
+
+volumes:
+  cra-mcp-data:

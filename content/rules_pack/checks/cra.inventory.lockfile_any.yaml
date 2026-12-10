@@ -1,0 +1,29 @@
+id: cra.inventory.lockfile_any
+severity: low
+summary: "No dependency lockfile found"
+kind: manifest_signal
+params:
+  operator: any
+  files:
+    - package-lock.json
+    - "**/package-lock.json"
+    - yarn.lock
+    - "**/yarn.lock"
+    - pnpm-lock.yaml
+    - "**/pnpm-lock.yaml"
+    - Pipfile.lock
+    - "**/Pipfile.lock"
+    - poetry.lock
+    - "**/poetry.lock"
+    - Cargo.lock
+    - "**/Cargo.lock"
+    - go.sum
+    - "**/go.sum"
+    - uv.lock
+    - "**/uv.lock"
+    - composer.lock
+    - "**/composer.lock"
+    - Gemfile.lock
+    - "**/Gemfile.lock"
+    - bun.lockb
+    - "**/bun.lock"

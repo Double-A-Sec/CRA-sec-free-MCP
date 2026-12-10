@@ -1,0 +1,27 @@
+id: deep.composite
+severity: low
+summary: "Deep composite nesting"
+kind: composite
+params:
+  operator: and
+  children:
+    - id: level2
+      severity: low
+      summary: "Level two composite"
+      kind: composite
+      params:
+        operator: and
+        children:
+          - id: level3
+            severity: low
+            summary: "Level three composite"
+            kind: composite
+            params:
+              operator: and
+              children:
+                - id: leaf
+                  severity: low
+                  summary: "Leaf check"
+                  kind: file_exists
+                  params:
+                    relative_path: README.md

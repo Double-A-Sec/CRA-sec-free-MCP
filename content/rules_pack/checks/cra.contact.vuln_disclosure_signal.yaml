@@ -1,0 +1,9 @@
+id: cra.contact.vuln_disclosure_signal
+severity: medium
+summary: "No vulnerability disclosure language detected in SECURITY documentation"
+kind: text_signal
+params:
+  relative_paths:
+    - SECURITY.md
+    - .github/SECURITY.md
+  signal_id: vuln_disclosure

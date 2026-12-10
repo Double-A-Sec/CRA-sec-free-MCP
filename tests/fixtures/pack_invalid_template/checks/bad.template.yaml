@@ -1,0 +1,6 @@
+id: bad.template
+severity: low
+summary: "Found {{matched_line}} in file"
+kind: file_exists
+params:
+  relative_path: README.md

@@ -1,0 +1,7 @@
+id: cra.ownership.codeowners
+severity: medium
+summary: "No CODEOWNERS file found"
+kind: path_pattern
+params:
+  pattern: "**/CODEOWNERS"
+  expect: present

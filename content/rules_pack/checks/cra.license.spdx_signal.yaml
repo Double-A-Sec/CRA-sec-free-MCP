@@ -1,0 +1,9 @@
+id: cra.license.spdx_signal
+severity: low
+summary: "No SPDX license identifier signal detected in LICENSE or README"
+kind: text_signal
+params:
+  relative_paths:
+    - LICENSE
+    - README.md
+  signal_id: spdx_identifier

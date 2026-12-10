@@ -1,0 +1,14 @@
+id: cra.ci.dependabot_or_renovate
+severity: medium
+summary: "No Dependabot or Renovate configuration found"
+kind: manifest_signal
+params:
+  operator: any
+  files:
+    - .github/dependabot.yml
+    - .github/dependabot.yaml
+    - renovate.json
+    - renovate.json5
+    - .renovaterc
+    - .renovaterc.json
+    - "**/renovate.json"

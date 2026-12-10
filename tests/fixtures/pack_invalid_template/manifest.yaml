@@ -1,0 +1,5 @@
+pack_version: "2099.01.0"
+schema_version: 1
+checks:
+  - id: bad.template
+    file: checks/bad.template.yaml

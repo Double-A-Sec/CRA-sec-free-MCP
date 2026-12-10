@@ -1,0 +1,8 @@
+tests/fixtures/repos/quality_500/
+tests/reports/*.json
+mutants/
+.mutmut-cache
+.coverage
+coverage.json
+htmlcov/
+mutation-nightly.json

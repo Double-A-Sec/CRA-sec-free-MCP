@@ -1,0 +1,66 @@
+pack_version: "2026.09.0"
+schema_version: 1
+checks:
+  # A. Vulnerability handling / security contact
+  - id: cra.contact.security_md
+    file: checks/cra.contact.security_md.yaml
+  - id: cra.contact.security_policy
+    file: checks/cra.contact.security_policy.yaml
+  - id: cra.contact.vuln_disclosure_signal
+    file: checks/cra.contact.vuln_disclosure_signal.yaml
+  - id: cra.contact.security_contact_signal
+    file: checks/cra.contact.security_contact_signal.yaml
+  - id: cra.contact.composite_minimum
+    file: checks/cra.contact.composite_minimum.yaml
+
+  # B. Product docs / support signals
+  - id: cra.docs.readme_present
+    file: checks/cra.docs.readme_present.yaml
+  - id: cra.docs.contributing
+    file: checks/cra.docs.contributing.yaml
+  - id: cra.docs.code_of_conduct
+    file: checks/cra.docs.code_of_conduct.yaml
+  - id: cra.docs.support
+    file: checks/cra.docs.support.yaml
+  - id: cra.docs.changelog
+    file: checks/cra.docs.changelog.yaml
+
+  # C. SBOM / software inventory
+  - id: cra.sbom.any_present
+    file: checks/cra.sbom.any_present.yaml
+  - id: cra.inventory.lockfile_any
+    file: checks/cra.inventory.lockfile_any.yaml
+  - id: cra.sbom.composite_inventory
+    file: checks/cra.sbom.composite_inventory.yaml
+
+  # D. Secrets / hygiene (filename only)
+  - id: cra.hygiene.env_filename
+    file: checks/cra.hygiene.env_filename.yaml
+  - id: cra.hygiene.private_key_filename
+    file: checks/cra.hygiene.private_key_filename.yaml
+  - id: cra.hygiene.pem_filename
+    file: checks/cra.hygiene.pem_filename.yaml
+  - id: cra.hygiene.key_filename
+    file: checks/cra.hygiene.key_filename.yaml
+  - id: cra.hygiene.aws_credentials_filename
+    file: checks/cra.hygiene.aws_credentials_filename.yaml
+  - id: cra.hygiene.composite_basics
+    file: checks/cra.hygiene.composite_basics.yaml
+
+  # E. Secure development / update signals
+  - id: cra.ci.github_workflows
+    file: checks/cra.ci.github_workflows.yaml
+  - id: cra.ci.dependabot_or_renovate
+    file: checks/cra.ci.dependabot_or_renovate.yaml
+  - id: cra.release.workflow_or_notes
+    file: checks/cra.release.workflow_or_notes.yaml
+
+  # F. License / transparency
+  - id: cra.license.spdx_signal
+    file: checks/cra.license.spdx_signal.yaml
+  - id: cra.license.license_file
+    file: checks/cra.license.license_file.yaml
+
+  # G. Access / ownership
+  - id: cra.ownership.codeowners
+    file: checks/cra.ownership.codeowners.yaml

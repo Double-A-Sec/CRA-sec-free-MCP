@@ -1,0 +1,6 @@
+id: cra.docs.code_of_conduct
+severity: low
+summary: "No CODE_OF_CONDUCT.md at repository root"
+kind: file_exists
+params:
+  relative_path: CODE_OF_CONDUCT.md

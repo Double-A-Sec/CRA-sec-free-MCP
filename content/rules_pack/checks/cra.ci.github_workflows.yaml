@@ -1,0 +1,7 @@
+id: cra.ci.github_workflows
+severity: medium
+summary: "No GitHub Actions workflow files found under .github/workflows/"
+kind: path_pattern
+params:
+  pattern: ".github/workflows/*"
+  expect: present

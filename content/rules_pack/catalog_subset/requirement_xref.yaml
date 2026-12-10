@@ -1,0 +1,79 @@
+# Human-readable theme map for the CRA MCP Rules Pack.
+# Not executed by the assessment engine — xref only.
+#
+# Early presence/signal checks are not formal EU CRA conformity evidence.
+
+pack_version: "2026.09.0"
+
+themes:
+  - id: cra.theme.vuln_handling
+    title: Vulnerability handling and security contact
+    description: >-
+      Early signals that a project documents how to report vulnerabilities and
+      who to contact. Does not prove an operational vulnerability-handling process.
+    check_ids:
+      - cra.contact.security_md
+      - cra.contact.security_policy
+      - cra.contact.vuln_disclosure_signal
+      - cra.contact.security_contact_signal
+      - cra.contact.composite_minimum
+
+  - id: cra.theme.docs_support
+    title: Product documentation and support signals
+    description: >-
+      Basic product documentation presence that helps users and operators
+      understand the product and support expectations.
+    check_ids:
+      - cra.docs.readme_present
+      - cra.docs.contributing
+      - cra.docs.code_of_conduct
+      - cra.docs.support
+      - cra.docs.changelog
+
+  - id: cra.theme.sbom_inventory
+    title: SBOM and software inventory
+    description: >-
+      Presence of SBOM-like artifacts or dependency lockfiles. Does not validate
+      SBOM completeness, format correctness, or supply-chain accuracy.
+    check_ids:
+      - cra.sbom.any_present
+      - cra.inventory.lockfile_any
+      - cra.sbom.composite_inventory
+
+  - id: cra.theme.secrets_hygiene
+    title: Secrets and repository hygiene
+    description: >-
+      Filename-only hygiene signals for common secret material. Never reads
+      secret file contents.
+    check_ids:
+      - cra.hygiene.env_filename
+      - cra.hygiene.private_key_filename
+      - cra.hygiene.pem_filename
+      - cra.hygiene.key_filename
+      - cra.hygiene.aws_credentials_filename
+      - cra.hygiene.composite_basics
+
+  - id: cra.theme.secure_dev_update
+    title: Secure development and update signals
+    description: >-
+      Presence of CI workflows, dependency update bots, and release automation
+      as weak signals of maintained update processes.
+    check_ids:
+      - cra.ci.github_workflows
+      - cra.ci.dependabot_or_renovate
+      - cra.release.workflow_or_notes
+
+  - id: cra.theme.license_transparency
+    title: License and transparency
+    description: >-
+      License file presence and SPDX identifier signals in allowlisted docs.
+    check_ids:
+      - cra.license.spdx_signal
+      - cra.license.license_file
+
+  - id: cra.theme.ownership
+    title: Access and ownership
+    description: >-
+      CODEOWNERS presence as a weak ownership/review signal.
+    check_ids:
+      - cra.ownership.codeowners

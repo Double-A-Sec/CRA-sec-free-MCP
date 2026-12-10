@@ -1,0 +1,11 @@
+id: early_vs_formal_compliance
+kind: informational
+title: "Early check vs formal compliance"
+body: >-
+  This Assessment highlights security practices for the EU Cyber
+  Resilience Act — missing security contacts, exposed secrets, and
+  unsigned releases. A formal audit covers more; this tool helps
+  you prepare now, entirely offline and open-source.
+learn_more_url: "https://cra-sec.example/docs/compliance-journey"
+presentation: verbatim_preferred
+locale: en
