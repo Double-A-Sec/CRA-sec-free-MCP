@@ -4,7 +4,7 @@ A free, open-source MCP server that runs an early EU Cyber Resilience Act (CRA)
 readiness Assessment on your repository, from any MCP client.
 
 - **Useful on its own.** Register a workspace, run the Assessment, and get findings
-  for security contacts, secrets hygiene, release signing and related CRA themes.
+  for security contacts, secrets hygiene, release process signals and related CRA themes.
 - **Offline, no account.** The whole Assessment runs on your machine. It needs no
   sign-in, token, API key or network access. Telemetry is off unless you turn it on.
 - **Complete as shipped.** Every check in the bundled Rules Pack runs here. Nothing in
