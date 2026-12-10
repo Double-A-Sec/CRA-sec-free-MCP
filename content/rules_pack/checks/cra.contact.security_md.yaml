@@ -1,0 +1,6 @@
+id: cra.contact.security_md
+severity: medium
+summary: "No SECURITY.md at repository root"
+kind: file_exists
+params:
+  relative_path: SECURITY.md

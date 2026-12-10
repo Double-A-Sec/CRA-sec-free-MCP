@@ -1,0 +1,6 @@
+id: cra.docs.readme_present
+severity: medium
+summary: "No README.md at repository root"
+kind: file_exists
+params:
+  relative_path: README.md

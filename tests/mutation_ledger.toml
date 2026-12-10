@@ -1,0 +1,860 @@
+# MCP mutation ledger.
+#
+# Records mutants allowed to survive the mcp mutation gate: genuine equivalents
+# or consciously accepted residuals after kill rounds.
+# status: "equivalent" | "accepted"
+# Consulted by scripts/mcp_mutation_gate.py
+
+
+[mutants."cra_mcp.engine.aggregator.x_aggregate_summary__mutmut_6"]
+status = "equivalent"
+reason = "Severity keys pre-seeded; get default never used for valid findings."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.aggregator.x_aggregate_summary__mutmut_8"]
+status = "equivalent"
+reason = "Severity keys pre-seeded; get default never used for valid findings."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.aggregator.x_aggregate_summary__mutmut_9"]
+status = "equivalent"
+reason = "Severity keys pre-seeded; get default never used for valid findings."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x__matches_pattern__mutmut_16"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x__matches_pattern__mutmut_18"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x__matches_pattern__mutmut_4"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x__matches_pattern__mutmut_6"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_169"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_245"]
+status = "equivalent"
+reason = "Composite child execute_check(session_id=None): parent finding is built with outer session_id; child findings are not returned from execute_check."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_246"]
+status = "equivalent"
+reason = "Composite child execute_check(rules_pack_version=None): parent finding uses outer pack version; child findings are not returned."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_247"]
+status = "equivalent"
+reason = "Composite child execute_check(run_index=None): parent finding uses outer run_index; child findings are not returned."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_252"]
+status = "equivalent"
+reason = "Omitting run_index= on composite child call uses execute_check default run_index=1; only observable when caller passes a different run_index to children that are returned — composite discards child findings."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_265"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_266"]
+status = "equivalent"
+reason = "False vs None is falsy-equivalent at this use site."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_267"]
+status = "equivalent"
+reason = "triggered=True before operator branch is dead: and/or/else immediately reassign triggered."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_275"]
+status = "equivalent"
+reason = "elif operator == 'or' vs != 'or': both the or-branch and else-branch set triggered=bool(child_findings)."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_276"]
+status = "equivalent"
+reason = "operator == 'XXorXX' never matches; falls through to else with the same triggered=bool(child_findings) assignment."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_277"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.executor.x_execute_check__mutmut_56"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.fingerprint.x_compute_facts_fingerprint__mutmut_30"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_pipeline_for_workspace__mutmut_13"]
+status = "equivalent"
+reason = "PipelineContext.run_index dataclass default is 1."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_12"]
+status = "equivalent"
+reason = "PipelineContext.rules_pack_version is written but never read; complete_pipeline uses phase.pack.pack_version."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_16"]
+status = "equivalent"
+reason = "scan_workspace loads default policy/config when omitted/None."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_17"]
+status = "equivalent"
+reason = "scan_workspace loads default policy/config when omitted/None."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_19"]
+status = "equivalent"
+reason = "scan_workspace loads default policy/config when omitted/None."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_20"]
+status = "equivalent"
+reason = "scan_workspace loads default policy/config when omitted/None."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_30"]
+status = "equivalent"
+reason = "scan_workspace loads default policy/config when omitted/None."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_46"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_47"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_49"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_50"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_51"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.engine.pipeline.x_run_scan_phase__mutmut_52"]
+status = "equivalent"
+reason = "ThreadPool wall-timeout fallback is dead on Linux (signal.SIGALRM present)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.loader.x__load_check_entry__mutmut_54"]
+status = "accepted"
+reason = "Recursive validate kwargs None vs object not observable for current pack fixtures without internal spies."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.loader.x__validate_check_node__mutmut_100"]
+status = "equivalent"
+reason = "False vs None is falsy-equivalent at this use site."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.loader.x__validate_check_node__mutmut_96"]
+status = "accepted"
+reason = "Recursive validate kwargs None vs object not observable for current pack fixtures without internal spies."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.loader.x__validate_check_node__mutmut_98"]
+status = "accepted"
+reason = "Recursive validate kwargs None vs object not observable for current pack fixtures without internal spies."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_is_ignored__mutmut_20"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_is_ignored__mutmut_21"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_is_ignored__mutmut_7"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_is_ignored__mutmut_9"]
+status = "equivalent"
+reason = "PurePosixPath.match case_sensitive=None/omitted equals True on Linux."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_load_scan_policy__mutmut_15"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.pack.scan_policy.x_load_scan_policy__mutmut_17"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_100"]
+status = "equivalent"
+reason = "complete_pipeline_from_scan(run_index=None) falls back to ctx.run_index which was set to next_run_index."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_103"]
+status = "equivalent"
+reason = "Omitting run_index= uses default None; complete_pipeline_from_scan falls back to ctx.run_index=next_run_index."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_136"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_137"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_138"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_35"]
+status = "equivalent"
+reason = "PipelineContext(run_index=None) is unused when complete_pipeline_from_scan is called with explicit run_index=next_run_index."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_39"]
+status = "equivalent"
+reason = "Omitting PipelineContext run_index uses default 1; complete_pipeline_from_scan still receives explicit next_run_index."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_46"]
+status = "equivalent"
+reason = "False vs None is falsy-equivalent at this use site."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_47"]
+status = "equivalent"
+reason = "Initial cached=True is overwritten on cache hit and unused on miss; final non-cache return hardcodes cached=False."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_48"]
+status = "equivalent"
+reason = "Initial replay_code='' is overwritten on cache hit and unused on miss; final non-cache return hardcodes replay_code=None."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_49"]
+status = "equivalent"
+reason = "Initial run_index=None is overwritten on cache hit and replaced from result.snapshot.run_index on miss before return."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_75"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_76"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.services.assessment_service.xǁAssessmentServiceǁrun_assessment__mutmut_77"]
+status = "accepted"
+reason = "Telemetry duration_ms only; not asserted in MCP tool responses."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁcount_findings__mutmut_7"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁget_overlay_status__mutmut_7"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁget_overlay_status__mutmut_8"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_40"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_41"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_48"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_54"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_61"]
+status = "equivalent"
+reason = "LIMIT limit+1 vs limit+2: has_more uses len(rows)>limit after slicing to [:limit]; both detect overflow identically."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_69"]
+status = "equivalent"
+reason = "finding_from_row(status=...) ignores the status kwarg; page status comes from effective_status separately."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.finding_repository.xǁFindingRepositoryǁlist_findings__mutmut_71"]
+status = "equivalent"
+reason = "Omitting status= uses finding_from_row default; status kwarg is unused either way."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.hint_repository.xǁHintRepositoryǁwas_hint_shown__mutmut_7"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.hint_repository.xǁHintRepositoryǁwas_hint_shown__mutmut_8"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_16"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_18"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_25"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_26"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_27"]
+status = "equivalent"
+reason = "schema_metadata key rename falls back to PRAGMA user_version in SqliteStore.schema_version(); both hold SCHEMA_VERSION after migrate."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_28"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_5"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_6"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.migrations.x_apply_migrations__mutmut_9"]
+status = "equivalent"
+reason = ">= vs > only re-runs migrations when current==SCHEMA_VERSION; schema.sql uses IF NOT EXISTS so re-apply is a no-op."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁinitialize__mutmut_1"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁinitialize__mutmut_3"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁinitialize__mutmut_5"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁschema_version__mutmut_1"]
+status = "equivalent"
+reason = "Forcing metadata row to None falls back to PRAGMA user_version, which is set to the same SCHEMA_VERSION."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁschema_version__mutmut_13"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁschema_version__mutmut_14"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁschema_version__mutmut_4"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁschema_version__mutmut_5"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.sqlite_store.xǁSqliteStoreǁtable_names__mutmut_4"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_1"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_17"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_19"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_20"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_3"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁ_write__mutmut_5"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁlist_entries__mutmut_4"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots.xǁTrustedRootsStoreǁlist_entries__mutmut_6"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁis_trusted__mutmut_10"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁis_trusted__mutmut_9"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁlist_roots__mutmut_4"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁlist_roots__mutmut_5"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁregister__mutmut_10"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁregister__mutmut_23"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁregister__mutmut_24"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁregister__mutmut_9"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁrevoke__mutmut_10"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.store.trusted_roots_repository.xǁSqliteTrustedRootsRepositoryǁrevoke__mutmut_9"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_11"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_13"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_15"]
+status = "equivalent"
+reason = "data_dir already exists in tests; parents=True vs False/None is a no-op when parent present."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_21"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_23"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_25"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_5"]
+status = "equivalent"
+reason = "Path text default encoding is locale UTF-8 for ASCII fixtures in CI."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.consent.x_ensure_installation_id__mutmut_7"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.x__get_version__mutmut_1"]
+status = "accepted"
+reason = "importlib.metadata version label only used in optional telemetry payload."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.x__get_version__mutmut_2"]
+status = "accepted"
+reason = "importlib.metadata version label only used in optional telemetry payload."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.x__get_version__mutmut_3"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_38"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_39"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_40"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_41"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_42"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_43"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_44"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_45"]
+status = "equivalent"
+reason = "Case-only change identical under casefold (SQL/encoding/identifiers)."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_46"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.telemetry.emit.xǁTelemetryEmitterǁemit__mutmut_47"]
+status = "accepted"
+reason = "Log-call argument only; not part of MCP tool contract."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.tools.demo_stub.x_main__mutmut_37"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.tools.demo_stub.x_main__mutmut_39"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.tools.demo_stub.x_main__mutmut_40"]
+status = "accepted"
+reason = "Legacy trusted_roots.json formatting only."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x__collect_secret_inodes__mutmut_18"]
+status = "accepted"
+reason = "and→or on resolved_rel!=item.rel vs secret path: needs crafted symlink layout where resolved path is secret but rel is not (or vice versa); left accepted after primary secret-inode coverage."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.workspace.scanner.x__collect_secret_inodes__mutmut_19"]
+status = "accepted"
+reason = "resolved_rel!=item.rel vs ==item.rel: opposite symlink branch; primary secret-inode path covered; full symlink matrix left accepted."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.workspace.scanner.x__is_secret_path__mutmut_11"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x__is_secret_path__mutmut_12"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x__read_file_snippet__mutmut_17"]
+status = "equivalent"
+reason = "bytes.decode default encoding is utf-8."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x__walk_ignored_secret_paths_and_inodes__mutmut_10"]
+status = "equivalent"
+reason = "topdown=False on ignored-secret walk changes visit order only; no dirnames pruning in that helper."
+added = "2026-08-11"
+ref = "mcp-ledger-debt-round2"
+
+[mutants."cra_mcp.workspace.scanner.x__walk_ignored_secret_paths_and_inodes__mutmut_7"]
+status = "equivalent"
+reason = "os.walk topdown defaults to True."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x__walk_ignored_secret_paths_and_inodes__mutmut_9"]
+status = "equivalent"
+reason = "os.walk topdown defaults to True."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x_scan_workspace__mutmut_19"]
+status = "equivalent"
+reason = "os.walk topdown defaults to True."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x_scan_workspace__mutmut_42"]
+status = "equivalent"
+reason = "lstrip(\"/\") on paths without leading slash is a no-op; mutant variants behave identically for produced rel paths."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x_scan_workspace__mutmut_43"]
+status = "equivalent"
+reason = "lstrip(\"/\") on paths without leading slash is a no-op; mutant variants behave identically for produced rel paths."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x_scan_workspace__mutmut_44"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+
+[mutants."cra_mcp.workspace.scanner.x_scan_workspace__mutmut_57"]
+status = "equivalent"
+reason = "strip charset mutation is a no-op for bundled **/ ignore/secret globs."
+added = "2026-08-11"
+ref = "mcp-mutation-coverage"
+

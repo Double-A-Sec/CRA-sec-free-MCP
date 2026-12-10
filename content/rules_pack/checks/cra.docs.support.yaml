@@ -1,0 +1,6 @@
+id: cra.docs.support
+severity: medium
+summary: "No SUPPORT.md at repository root"
+kind: file_exists
+params:
+  relative_path: SUPPORT.md

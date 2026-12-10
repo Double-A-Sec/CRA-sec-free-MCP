@@ -1,0 +1,7 @@
+id: cra.license.license_file
+severity: medium
+summary: "No LICENSE file found in the repository"
+kind: path_pattern
+params:
+  pattern: "LICENSE*"
+  expect: present

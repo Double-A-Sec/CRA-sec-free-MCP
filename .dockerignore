@@ -1,0 +1,15 @@
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+*.egg-info
+.venv
+venv
+tests/
+.git
+.gitignore
+*.md
+!README.md
+docker-compose.yml
+scripts/

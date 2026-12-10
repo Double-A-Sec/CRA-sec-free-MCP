@@ -1,0 +1,7 @@
+id: cra.docs.changelog
+severity: low
+summary: "No CHANGELOG file found in the repository"
+kind: path_pattern
+params:
+  pattern: "**/CHANGELOG*"
+  expect: present

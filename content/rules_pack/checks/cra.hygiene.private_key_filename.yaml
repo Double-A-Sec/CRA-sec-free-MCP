@@ -1,0 +1,7 @@
+id: cra.hygiene.private_key_filename
+severity: high
+summary: "Private key filename pattern detected in the repository"
+kind: path_pattern
+params:
+  pattern: "**/*id_rsa*"
+  expect: absent

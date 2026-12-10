@@ -1,0 +1,19 @@
+id: cra.hygiene.composite_basics
+severity: medium
+summary: "Basic repository hygiene checks failed"
+kind: composite
+params:
+  operator: and
+  children:
+    - id: cra.hygiene.env_filename
+      severity: high
+      summary: ".env file present in repository"
+      kind: path_pattern
+      params:
+        pattern: "**/.env"
+    - id: cra.contact.security_md
+      severity: medium
+      summary: "No SECURITY.md at repository root"
+      kind: file_exists
+      params:
+        relative_path: SECURITY.md

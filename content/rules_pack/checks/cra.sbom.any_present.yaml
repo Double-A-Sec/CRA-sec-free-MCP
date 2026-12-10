@@ -1,0 +1,14 @@
+id: cra.sbom.any_present
+severity: medium
+summary: "No SBOM-like inventory file found"
+kind: manifest_signal
+params:
+  operator: any
+  files:
+    - bom.json
+    - "**/bom.json"
+    - "**/cyclonedx*.json"
+    - "**/spdx*.json"
+    - "**/spdx*.spdx"
+    - "**/sbom*.json"
+    - "**/sbom*.xml"

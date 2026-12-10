@@ -1,0 +1,50 @@
+id: cra.sbom.composite_inventory
+severity: medium
+summary: "No SBOM-like inventory file and no dependency lockfile found"
+kind: composite
+params:
+  operator: and
+  children:
+    - id: cra.sbom.any_present
+      severity: medium
+      summary: "No SBOM-like inventory file found"
+      kind: manifest_signal
+      params:
+        operator: any
+        files:
+          - bom.json
+          - "**/bom.json"
+          - "**/cyclonedx*.json"
+          - "**/spdx*.json"
+          - "**/spdx*.spdx"
+          - "**/sbom*.json"
+          - "**/sbom*.xml"
+    - id: cra.inventory.lockfile_any
+      severity: low
+      summary: "No dependency lockfile found"
+      kind: manifest_signal
+      params:
+        operator: any
+        files:
+          - package-lock.json
+          - "**/package-lock.json"
+          - yarn.lock
+          - "**/yarn.lock"
+          - pnpm-lock.yaml
+          - "**/pnpm-lock.yaml"
+          - Pipfile.lock
+          - "**/Pipfile.lock"
+          - poetry.lock
+          - "**/poetry.lock"
+          - Cargo.lock
+          - "**/Cargo.lock"
+          - go.sum
+          - "**/go.sum"
+          - uv.lock
+          - "**/uv.lock"
+          - composer.lock
+          - "**/composer.lock"
+          - Gemfile.lock
+          - "**/Gemfile.lock"
+          - bun.lockb
+          - "**/bun.lock"

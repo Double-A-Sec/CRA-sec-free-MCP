@@ -1,0 +1,12 @@
+id: cra.release.workflow_or_notes
+severity: low
+summary: "No release workflow or RELEASE notes file found"
+kind: manifest_signal
+params:
+  operator: any
+  files:
+    - .github/workflows/release.yml
+    - .github/workflows/release.yaml
+    - RELEASE.md
+    - RELEASE
+    - "**/RELEASE*"

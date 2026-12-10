@@ -1,0 +1,7 @@
+id: cra.contact.security_policy
+severity: medium
+summary: "No SECURITY.md found at repository root or under .github/"
+kind: path_pattern
+params:
+  pattern: "**/SECURITY.md"
+  expect: present

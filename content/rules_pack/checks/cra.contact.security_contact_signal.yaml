@@ -1,0 +1,9 @@
+id: cra.contact.security_contact_signal
+severity: medium
+summary: "No security contact signal detected in SECURITY documentation"
+kind: text_signal
+params:
+  relative_paths:
+    - SECURITY.md
+    - .github/SECURITY.md
+  signal_id: security_contact
